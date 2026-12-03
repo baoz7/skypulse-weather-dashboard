@@ -1,0 +1,23 @@
+{
+  "name": "skypulse-weather-dashboard",
+  "version": "1.0.0",
+  "description": "Live Weather Dashboard with Activity Advisor, Humidity & Wind Forecasts, Random City Explorer, and Optional User Accounts",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test:backend": "npm --prefix backend test"
+  },
+  "keywords": [
+    "weather-dashboard",
+    "open-meteo",
+    "react",
+    "express",
+    "sqlite",
+    "activity-advisor"
+  ],
+  "license": "MIT"
+}
